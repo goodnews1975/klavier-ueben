@@ -16,6 +16,8 @@ Vor jedem Update im Eltern-Bereich „Fortschritt exportieren“ drücken.
 
 ## Teil A: Die Aufträge, mit denen die App gebaut wurde
 
+A1 bis A7 folgen der Vorlage zu [Little Maestro Piano Tutor](https://ryanleachmaniac.gumroad.com/l/fojktx) von Ryan Leachman. A8 bis A13 sind eigene Ergänzungen.
+
 ### A1. Grundgerüst (04.12.2026)
 
 ```text

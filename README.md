@@ -4,7 +4,7 @@ Eine Übungs-App fürs Klavier, gedacht für Kinder, die gerade anfangen. Die ga
 
 Ein echtes Digitalpiano wird über USB-MIDI angeschlossen (getestet mit einem Kawai). Ohne Klavier kann man die Tasten am Bildschirm antippen oder die Computertastatur benutzen.
 
-Entstanden ist die App im Dezember 2026 Schritt für Schritt im Gespräch mit einer KI (Claude). Jeder Schritt war ein kurzer Auftrag in Alltagssprache. Die Aufträge stehen in [docs/prompts.md](docs/prompts.md). Damit lässt sich nachvollziehen, wie die App gewachsen ist, und man kann sie auf dieselbe Art erweitern.
+Vorbild war [Little Maestro Piano Tutor](https://ryanleachmaniac.gumroad.com/l/fojktx) von Ryan Leachman. Code daraus ist nicht übernommen. Entstanden ist die App im Dezember 2026 Schritt für Schritt im Gespräch mit einer KI (Claude). Jeder Schritt war ein kurzer Auftrag in Alltagssprache. Die Aufträge stehen in [docs/prompts.md](docs/prompts.md). Damit lässt sich nachvollziehen, wie die App gewachsen ist, und man kann sie auf dieselbe Art erweitern.
 
 ## Was die App kann (kurz)
 

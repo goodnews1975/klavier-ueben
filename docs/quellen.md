@@ -4,8 +4,9 @@
 
 Die App beruht nicht auf fremdem Code. Sie wurde von der KI Claude (Anthropic) nach den Aufträgen in [prompts.md](prompts.md) geschrieben, ohne Bibliotheken.
 
-Die Idee und die ersten sieben Aufträge (App, Spiel, Level, Treffer, Serie, Eltern-Bereich) folgen einer englischen Prompt-Vorlage: „Baue eine Klavier-Übungs-App als eine einzige HTML-Datei für ein 10-jähriges Kind mit Kawai-Klavier“.
-❓ Woher die Vorlage stammt, ist nicht notiert. Bitte vor der Veröffentlichung ergänzen (z. B. Link zum Beitrag oder Newsletter).
+**Vorbild:** [Little Maestro Piano Tutor](https://ryanleachmaniac.gumroad.com/l/fojktx) von Ryan Leachman ([@RG_Leachman](https://x.com/RG_Leachman)), eine Klavier-App im Browser, die er für seine Tochter gebaut hat und auf Gumroad zum frei wählbaren Preis anbietet. Die Idee und die ersten sieben Aufträge (App, Spiel, Level, Treffer, Serie, Eltern-Bereich) folgen dieser Vorlage.
+
+Aus Little Maestro ist **kein Code** übernommen. „Klavier üben“ wurde vollständig neu nach den Aufträgen in [prompts.md](prompts.md) geschrieben.
 
 Genutzte Browser-Schnittstellen (Standards, keine Bibliotheken):
 - [Web MIDI API](https://webaudio.github.io/web-midi-api/) für das Klavier
@@ -58,6 +59,20 @@ Alles Volks- und Kinderlieder oder klassische Stücke, deren Melodien gemeinfrei
 4. `syl.py` trennt die Wörter in Silben, `align.py` und `accept.py` ordnen die Silben den Tönen zu und verwerfen unsichere Zuordnungen.
 
 ## 4. Unterschiede zur Vorlage und zu den Quellen
+
+### Gegenüber Little Maestro
+Nach der Produktbeschreibung auf Gumroad (Stand 07.12.2026):
+
+| Little Maestro | Klavier üben |
+|---|---|
+| 135 Lieder in 13 „Welten“, davon 85 Anfängerlieder aus der Kjos-Klavierschule | 20 Level-Lieder (gemeinfreie Kinder- und Volkslieder, Klassik) und 99 Melodien geistlicher Lieder, keine Lieder aus Lehrbüchern |
+| englisch | deutsch, deutsche Tonnamen |
+| „Piano Hero“ mit 4 Tempostufen | „Spiel“ mit 3 Tempostufen, erst nach dem Üben freigeschaltet |
+| läuft in Chrome, Safari, Firefox, Edge | Klavier nur in Chrome/Edge (Web MIDI), Bildschirmtasten überall |
+| Download als ZIP, Anleitung zum Anpassen | eine einzige HTML-Datei, offen auf GitHub, Lieder direkt im Code |
+| – | mehrere Spieler, Eltern-Bereich mit Statistik, Export und Import |
+| – | Übe-Serie mit Schneeflocken, Sticker-Album |
+| – | Liedtexte und Silben unter den Noten, Betrieb fürs Android-Tablet über https |
 
 ### Gegenüber den ursprünglichen Aufträgen
 | Vorlage | In der App |
