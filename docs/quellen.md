@@ -49,8 +49,9 @@ Alles Volks- und Kinderlieder oder klassische Stücke, deren Melodien gemeinfrei
 - **Titel:** „Geistliche Lieder – Register nach Titeln“ derselben Seite.
 - **Texte:** die Textseiten `https://www.bruederbewegung.de/themen/lieder/001_010.html` bis `141_147.html`.
 
-**Rechte:** Die Lieder stammen meist aus der Zeit um 1850–1870. Die Dichter sind vor über 70 Jahren gestorben oder unbekannt, die Texte gelten deshalb als gemeinfrei. Ob für die MIDI-Sätze selbst Rechte bestehen, ist nicht geklärt.
-❓ Vor der Veröffentlichung klären: Erlaubt bruederbewegung.de die Weitergabe der aus den MIDI-Dateien gewonnenen Melodien? Sonst die Lieder vor dem Hochladen entfernen (siehe [prompts.md](prompts.md), Abschnitt „Geistliche Lieder herausnehmen“).
+**Rechte:** Die Lieder stammen meist aus der Zeit um 1850–1870. Die Dichter sind vor über 70 Jahren gestorben oder unbekannt, die Texte gelten deshalb als gemeinfrei. Übernommen ist nur die Melodie (Sopran), nicht der vierstimmige Satz der MIDI-Dateien. Die MIDI-Dateien selbst liegen nicht im Repository.
+
+Alle Rechte an den Dateien und der Sammlung liegen bei bruederbewegung.de. Wer als Rechteinhaber etwas dagegen hat, dass die Melodien hier stehen, meldet sich bitte über ein Issue. Die Lieder werden dann entfernt (siehe [prompts.md](prompts.md), Abschnitt „Geistliche Lieder herausnehmen“).
 
 **Wie sie in die App kamen** (Skripte in `tools/`):
 1. `midiread.py` liest die MIDI-Dateien.

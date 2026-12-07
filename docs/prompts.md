@@ -211,7 +211,7 @@ dass Takte und Gesamtlänge genau mit der Datei übereinstimmen. Alle Lieder sin
 Level, mit Suche nach Nummer und Titel.
 ```
 
-**Geistliche Lieder herausnehmen** (z. B. vor einer Veröffentlichung)
+**Geistliche Lieder herausnehmen** (z. B. für eine Fassung ohne sie)
 ```text
 Entferne die Abteilung „Geistliche Lieder“ mit allen Melodien, Texten und Silben (HYMNS,
 LYRICS, SYL) und alles, was nur dafür da ist. Die Level-Lieder und der gespeicherte
