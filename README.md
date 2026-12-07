@@ -1,5 +1,7 @@
 # Klavier üben 🎹
 
+**Ausprobieren:** https://goodnews1975.github.io/klavier-ueben/
+
 Eine Übungs-App fürs Klavier, gedacht für Kinder, die gerade anfangen. Die ganze App ist **eine einzige HTML-Datei** (`index.html`). Sie braucht keine Installation, keine fremden Bibliotheken und kein Internet. Sie läuft in Google Chrome am PC oder auf einem Android-Tablet.
 
 Ein echtes Digitalpiano wird über USB-MIDI angeschlossen (getestet mit einem Kawai). Ohne Klavier kann man die Tasten am Bildschirm antippen oder die Computertastatur benutzen.
