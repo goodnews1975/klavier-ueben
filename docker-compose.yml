@@ -1,0 +1,14 @@
+# Klavier üben – statische Webseite mit nginx
+# Erreichbar unter http://<server-ip>:8766, für Tablets davor einen Reverse Proxy mit https setzen.
+services:
+  klavier-ueben:
+    image: nginx:alpine
+    container_name: klavier-ueben
+    restart: unless-stopped
+    ports:
+      - "8766:80"
+    volumes:
+      - ./index.html:/usr/share/nginx/html/index.html:ro
+      - ./manifest.json:/usr/share/nginx/html/manifest.json:ro
+      - ./icon-192.png:/usr/share/nginx/html/icon-192.png:ro
+      - ./icon-512.png:/usr/share/nginx/html/icon-512.png:ro

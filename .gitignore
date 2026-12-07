@@ -1,0 +1,14 @@
+# Sicherungen des Fortschritts (enthalten Namen der Kinder)
+klavier-fortschritt-*.json
+
+# Eingangsdaten und Zwischenstände der Werkzeuge
+tools/ksgl_mid/
+tools/ksgl_txt/
+tools/ksgl_titel.md
+tools/hymns.js
+tools/ksgl_*.json
+tools/__pycache__/
+
+# alte Fassungen
+index.vor-*.html
+*.before-*.html
